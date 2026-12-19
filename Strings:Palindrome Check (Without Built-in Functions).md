@@ -13,8 +13,15 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+a = "google"
+
+if a == a[::-1]:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
 
 ## Output
+<img width="1482" height="432" alt="image" src="https://github.com/user-attachments/assets/2652a68f-37f6-4f2c-909c-35799a140c3b" />
 
 ## Result
+Thus, the Python program to check whether a string is a palindrome without using built-in functions was successfully implemented using string slicing.
